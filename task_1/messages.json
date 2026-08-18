@@ -1,0 +1,16 @@
+{
+  "errors": {
+    "invalid_command": "Enter a command:",
+    "missing_args": "Enter the argument for the command",
+    "contact_not_found": "Contact not found."
+  },
+  "messages": {
+    "welcome": "Welcome to the assistant bot!",
+    "goodbye": "Good bye!",
+    "hello": "How can I help you?",
+    "contact_added": "Contact added.",
+    "contact_updated": "Contact updated.",
+    "no_contacts": "No contacts found.",
+    "phone_added": "Phone added."
+  }
+}
